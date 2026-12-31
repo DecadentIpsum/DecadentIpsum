@@ -10,12 +10,12 @@ I lead teams of AI agents that build software. They're fast, but they get things
 ```md
 # AGENTS.md
 
-- Plan before writing code.
-- Keep changes small and reviewable.
-- Get an independent review.
-- Prove it works with tests.
-- Ask when requirements are unclear.
-- Measure quality and cost.
+- Automate what repeats.
+- Delegate by default.
+- Measure every run.
+- Optimize for quality, then cost.
+- Turn every mistake into a rule.
+- Give proven agents more work.
 ```
 
 [Website](https://www.decadentipsum.me) · [LinkedIn](https://www.linkedin.com/in/decadentipsum) · [X](https://www.x.com/DecadentIpsum) · [Instagram](https://www.instagram.com/decadentipsum/)
