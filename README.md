@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DecadentIpsum/DecadentIpsum/master/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/DecadentIpsum/DecadentIpsum/master/assets/banner-light.svg" width="100%" alt="Three AI agents write ANDROID in a contribution graph. Andreas corrects it to ANDREAS.">
-</picture>
+<a href="https://www.decadentipsum.me/agents">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DecadentIpsum/DecadentIpsum/master/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/DecadentIpsum/DecadentIpsum/master/assets/banner-light.svg" width="100%" alt="Three AI agents write ANDROID in a contribution graph. Andreas corrects it to ANDREAS.">
+  </picture>
+</a>
 
 ## Andreas Zaralis
 
@@ -15,14 +17,12 @@ I lead teams of AI agents that build software. I design the workflow, decide wha
 - **During review**, I read the code and try to break the result. A missed case becomes a new test.
 - **Across runs**, I compare quality and cost. I give an agent more freedom when its results justify it.
 
-### A bug you can put your finger on
+### Your turn at the keyboard
 
-I spent years building websites and web apps as a full stack engineer. One of my most useful review tools is still my phone.
+I asked three AI agents to spell my name. The disco ball was their idea.
 
-On [my Macintosh](https://www.decadentipsum.me/), I spotted stickers covering their own clues. An agent fixed the layout and found a second bug. The browser sometimes dropped the first tap after a swipe. Now a test swipes, taps and checks which clue appears.
-
-Try `stickers` on your phone or [see what else we caught](https://www.decadentipsum.me/log).
+[Wake my Macintosh](https://www.decadentipsum.me/) and type [`agents`](https://www.decadentipsum.me/agents).
 
 ---
 
-[Website](https://www.decadentipsum.me/) · [Watch the agents](https://www.decadentipsum.me/agents) · [LinkedIn](https://www.linkedin.com/in/decadentipsum/) · [X](https://x.com/DecadentIpsum) · [Instagram](https://www.instagram.com/decadentipsum/)
+[LinkedIn](https://www.linkedin.com/in/decadentipsum/) · [X](https://x.com/DecadentIpsum) · [Instagram](https://www.instagram.com/decadentipsum/)
