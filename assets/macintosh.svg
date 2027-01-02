@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="336" viewBox="0 0 264 112" role="img" aria-labelledby="title desc">
+  <title id="title">Wake my Macintosh</title>
+  <desc id="desc">Three little cursors type agents on a Macintosh. The moon gives way to a disco ball.</desc>
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#edecee"/><stop offset="1" stop-color="#c1bce4"/>
+    </linearGradient>
+    <radialGradient id="glass">
+      <stop stop-color="#29263c"/><stop offset="1" stop-color="#15141b"/>
+    </radialGradient>
+    <pattern id="crt" patternUnits="userSpaceOnUse" width="2" height="2">
+      <path d="M0 0h2v.35H0z" fill="#82e2ff" opacity=".12"/>
+    </pattern>
+    <pattern id="keys" width="6" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#9289c4" d="M0 0h5v4H0z"/>
+      <path fill="#edecee" d="M0 0h5v3H0z"/>
+    </pattern>
+    <path id="glint" d="M-1-4h2v3h3v2H1v3h-2V1h-3v-2h3z"/>
+    <path id="pointer" d="M0 0v12h1v-1h1v-1h1V9h1v2h1v2h1v1h2v-2H7v-2H6V8h4V7H9V6H8V5H7V4H6V3H5V2H3V1H2V0z" stroke="#15141b" stroke-width="1.6" paint-order="stroke"/>
+    <path id="cord" d="M176 84h17q12 0 12 4t-9 4q-9 0-9 4t10 4"/>
+    <clipPath id="bulb"><circle r="13"/></clipPath>
+  </defs>
+  <style>
+    .mint{fill:#61ffca}.rose{fill:#f694ff}.ice{fill:#82e2ff}.iris{fill:#a277ff}
+    .ink{fill:#15141b}.shade{fill:#3d375e}.paper{fill:#edecee}
+    .loop{animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+    .one{animation-name:one}.two{animation-name:two}.three{animation-name:three}
+    @keyframes one{0%,8%,28%,100%{transform:translate(53px,18px)}15%,18%{transform:translate(102px,92px)}20%,22%{transform:translate(114px,92px)}}
+    @keyframes two{0%,17%,38%,100%{transform:translate(31px,52px)}25%,27%{transform:translate(126px,92px)}30%,32%{transform:translate(138px,92px)}}
+    @keyframes three{0%,27%,51%,100%{transform:translate(211px,52px)}35%,37%{transform:translate(144px,92px)}39%,41%{transform:translate(156px,96px)}44%,45%{transform:translate(169px,92px)}}
+    .labelone{animation-name:first}.labeltwo{animation-name:second}.labelthree{animation-name:third}
+    @keyframes first{0%,8%,28%,100%{opacity:1}10%,26%{opacity:0}}
+    @keyframes second{0%,17%,38%,100%{opacity:1}19%,36%{opacity:0}}
+    @keyframes third{0%,27%,51%,100%{opacity:1}29%,49%{opacity:0}}
+    .tap{opacity:0;animation-name:press;animation-timing-function:steps(1)}
+    @keyframes press{0%{opacity:1}1.4%,100%{opacity:0}}
+    .letter,.caret{animation-timing-function:steps(1)}
+    .caret{animation-name:type}
+    @keyframes type{0%{transform:translateX(0)}16%{transform:translateX(7px)}20%{transform:translateX(14px)}26%{transform:translateX(21px)}30%{transform:translateX(28px)}36%{transform:translateX(35px)}40%,100%{transform:translateX(42px)}}
+    .a{animation-name:a}.g{animation-name:g}.e{animation-name:e}.n{animation-name:n}.t{animation-name:t}.s{animation-name:s}
+    @keyframes a{0%{opacity:0}16%,100%{opacity:1}}
+    @keyframes g{0%{opacity:0}20%,100%{opacity:1}}
+    @keyframes e{0%{opacity:0}26%,100%{opacity:1}}
+    @keyframes n{0%{opacity:0}30%,100%{opacity:1}}
+    @keyframes t{0%{opacity:0}36%,100%{opacity:1}}
+    @keyframes s{0%{opacity:0}40%,100%{opacity:1}}
+    .cursor{animation:blink 1.2s steps(1) infinite}
+    @keyframes blink{68%{opacity:.3}}
+    .sky{animation-name:night}
+    @keyframes night{0%,44%,95%,100%{opacity:1}50%,89%{opacity:0}}
+    .party{animation-name:party}
+    @keyframes party{0%,48%,94%,100%{opacity:0}54%,88%{opacity:1}}
+    .ball{animation-name:lower}
+    @keyframes lower{0%,45%,97%,100%{transform:translateY(-42px)}55%{transform:translateY(2px)}59%,89%{transform:translateY(0)}}
+    .spin{animation:spin 1.9s linear infinite}
+    @keyframes spin{to{transform:translateX(24px)}}
+    .bar{transform-origin:0 40px;animation:dance .83s infinite alternate ease-in-out}
+    @keyframes dance{0%{transform:scaleY(.28)}45%{transform:scaleY(.97)}70%{transform:scaleY(.55)}100%{transform:scaleY(.82)}}
+    .blink{animation:twinkle 1.7s ease-in-out infinite alternate}
+    @keyframes twinkle{from{opacity:.2}to{opacity:1}}
+    @media(prefers-reduced-motion:reduce){
+      *{animation:none!important}
+      .party,.caret,.tap{display:none}
+    }
+  </style>
+  <g shape-rendering="crispEdges">
+    <!-- Ground line, wire and recessed foot -->
+    <path class="shade" opacity=".25" d="M31 105h39v2H31zm46 0h110v3H77zm120 0h26v2h-26z"/>
+    <use href="#cord" stroke="#29263c" stroke-width="3" fill="none"/>
+    <use href="#cord" stroke="#b2abda" stroke-width="1.5" fill="none"/>
+    <path d="M89 77h86v20H89z" fill="#776e9c" stroke="#15141b" stroke-width="2"/>
+    <path d="M90 83h84v4H90z" class="shade"/>
+    <!-- Compact Macintosh -->
+    <path d="M87 5h90v2h2v2h2v71h-2v3h-2v2H87v-2h-2v-3h-2V9h2V7h2z" class="ink"/>
+    <path fill="url(#shell)" d="M87 7h90v2h2v71h-2v3H87v-3h-2V9h2z"/>
+    <path fill="#9388c0" d="M176 9h3v71h-2v3H87v-3h87v-2h2z"/>
+    <path fill="#fff" d="M87 7h89v2H88v2h-1v66h-2V9h2z"/>
+    <path class="paper" d="M92 12h80v2h2v52h-2v2H92v-2h-2V14h2z"/>
+    <path fill="#7a72a0" d="M92 12h80v2h2v50h-2v2H92v-2h-2V14h2z"/>
+    <path class="shade" d="M94 14h76v2h2v47h-2v2H94v-2h-2V16h2z"/>
+    <path fill="url(#glass)" d="M98 15h68v1h3v2h1v42h-1v2h-3v1H98v-1h-3v-2h-1V18h1v-2h3z"/>
+    <path class="paper" opacity=".28" d="M99 17h8v1h-5v1h-3v4h-2v-4h2zm-2 8h2v3h-2z"/>
+    <!-- Screen -->
+    <g class="sky loop">
+      <g transform="translate(107 22)">
+        <path class="paper" d="M23 0h3v1h-3zM21 1h4v1h-4zM20 2h4v1h-4zM19 3h4v1h-4zM18 4h5v1h-5zM18 5h5v1h-5zM18 6h5v1h-5zM18 7h5v1h-5zM18 8h5v1h-5zM20 9h2v1h-2z"/>
+        <path class="shade" d="M7 13h14v1h-14zM31 17h14v1h-14z"/>
+        <path class="ice" d="M38 2h1v1h-1zM37 3h3v1h-3zM38 4h1v1h-1zM46 6h1v1h-1zM20 18h1v1h-1z"/>
+        <path class="iris" d="M11 1h1v1h-1zM6 4h1v1h-1zM5 5h3v1h-3zM6 6h1v1h-1zM42 10h1v1h-1zM11 11h4v1h-4zM41 11h3v1h-3zM9 12h9v1h-9zM42 12h1v1h-1zM35 15h4v1h-4zM33 16h9v1h-9z"/>
+        <path class="mint" d="M33 8h1v1h-1zM3 13h1v1h-1zM14 15h1v1h-1zM13 16h3v1h-3zM14 17h1v1h-1z"/>
+        <path class="ice" d="M23 8h1v1h-1zM22 9h2v1h-2zM21 10h5v1h-5zM22 11h8v1h-8zM23 12h5v1h-5z"/>
+        <path class="rose" d="M18 9h2v1h-2zM18 10h3v1h-3zM19 11h3v1h-3zM30 11h1v1h-1zM20 12h3v1h-3zM28 12h2v1h-2zM21 13h8v1h-8zM23 14h4v1h-4z"/>
+      </g>
+    </g>
+    <g class="party loop">
+      <path class="bar mint" style="animation-delay:-0ms" d="M105 40v-8h3v8z"/>
+        <path class="bar iris" style="animation-delay:-179ms" d="M110 40v-14h3v14z"/>
+        <path class="bar rose" style="animation-delay:-358ms" d="M115 40v-18h3v18z"/>
+        <path class="bar ice" style="animation-delay:-537ms" d="M120 40v-11h3v11z"/>
+        <path class="bar mint" style="animation-delay:-716ms" d="M125 40v-17h3v17z"/>
+        <path class="bar iris" style="animation-delay:-65ms" d="M130 40v-21h3v21z"/>
+        <path class="bar rose" style="animation-delay:-244ms" d="M135 40v-14h3v14z"/>
+        <path class="bar ice" style="animation-delay:-423ms" d="M140 40v-8h3v8z"/>
+        <path class="bar mint" style="animation-delay:-602ms" d="M145 40v-19h3v19z"/>
+        <path class="bar iris" style="animation-delay:-781ms" d="M150 40v-10h3v10z"/>
+        <path class="bar rose" style="animation-delay:-130ms" d="M155 40v-7h3v7z"/>
+    </g>
+    <g transform="translate(101 48)">
+      <path class="mint" d="M0 0h2v1h2v1h2v1h1v2H6v1H4v1H2v1H0V6h2V5h2V3H2V2H0z"/>
+      <g transform="translate(11)">
+        <path class="letter a loop mint" transform="translate(0)" d="M1 2h3v1h-3zM4 3h1v1h-1zM1 4h4v1h-4zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h4v1h-4z"/>
+        <path class="letter g loop mint" transform="translate(7)" d="M1 2h4v1h-4zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM1 5h4v1h-4zM4 6h1v1h-1zM1 7h3v1h-3z"/>
+        <path class="letter e loop rose" transform="translate(14)" d="M1 2h3v1h-3zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h5v1h-5zM0 5h1v1h-1zM1 6h4v1h-4z"/>
+        <path class="letter n loop rose" transform="translate(21)" d="M0 2h1v1h-1zM2 2h2v1h-2zM0 3h2v1h-2zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1z"/>
+        <path class="letter t loop ice" transform="translate(28)" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM3 6h2v1h-2z"/>
+        <path class="letter s loop ice" transform="translate(35)" d="M1 2h4v1h-4zM0 3h1v1h-1zM1 4h3v1h-3zM4 5h1v1h-1zM0 6h4v1h-4z"/>
+        <g class="caret loop"><path class="cursor mint" d="M0 0h5v8H0z"/></g>
+      </g>
+    </g>
+    <path d="M95 17h74v44H95z" fill="url(#crt)"/>
+    <!-- Drive, indicator and three colour badge -->
+    <path class="shade" d="M92 70h8v8h-8z"/>
+    <path class="mint" d="M93 71h6v2h-6z"/><path class="ice" d="M93 73h6v2h-6z"/><path class="iris" d="M93 75h6v2h-6z"/>
+    <path fill="#edecee" d="M136 73h35v4h-35z"/>
+    <path class="ink" d="M136 72h26v-1h9v5h-9v-1h-26z"/>
+    <path class="mint blink" d="M164 73h5v1h-5z"/>
+    <!-- Keycaps -->
+    <path class="ink" d="M81 88h102v3h1v4h1v5h1v5h-2v2H80v-2h-2v-5h1v-5h1v-4h1z"/>
+    <path fill="#9388c0" d="M81 99h102v6H81z"/>
+    <path class="paper" d="M83 90h98v4h1v4h2v5H80v-5h2v-4h1z"/>
+    <path class="shade" d="M85 87h94v14H85z"/>
+    <path fill="url(#keys)" d="M90 88h84v12H90z"/>
+    <path class="paper" d="M86 92h9v3h-9zm0 4h9v3h-9zm82-8h10v3h-10zm0 8h10v3h-10z"/>
+    <path class="mint" d="M86 88h7v3h-7z"/>
+    <path class="iris" d="M168 92h10v3h-10z"/>
+    <path fill="#c1bce4" d="M108 96h47v3h-47z"/>
+    <path class="loop tap mint" style="animation-delay:1.92s" d="M102 92h5v3h-5z"/>
+    <path class="loop tap mint" style="animation-delay:2.40s" d="M114 92h5v3h-5z"/>
+    <path class="loop tap rose" style="animation-delay:3.12s" d="M126 92h5v3h-5z"/>
+    <path class="loop tap rose" style="animation-delay:3.60s" d="M138 92h5v3h-5z"/>
+    <path class="loop tap ice" style="animation-delay:4.32s" d="M144 92h5v3h-5z"/>
+    <path class="loop tap ice" style="animation-delay:4.80s" d="M156 96h5v3h-5z"/>
+    <path class="loop tap ice" style="animation-delay:5.28s" d="M168 92h10v3h-10z"/>
+    <!-- Floppy and mouse -->
+    <g transform="translate(34 87) skewX(13)">
+      <path class="ink" d="M0 0h27v2h3v16H0z"/>
+      <path class="iris" d="M2 2h24v2h2v12H2z"/>
+      <path class="shade" d="M5 2h18v5H5z"/>
+      <path class="paper" d="M6 2h12v4H6zM6 9h18v7H6z"/>
+      <path class="mint" d="M7 9h1v7H7z"/>
+      <path class="ink" d="M10 15v-4h1v-1h2v1h1v4h-1v-2h-2v2zm1-3h2v-1h-2zm5-2h4v2h-1v1h-1v1h2v1h-4v-2h1v-1h1v-1h-2z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(195 88) skewX(12)">
+      <path class="ink" d="M2 0h18v2h2v14h-2v2H2v-2H0V2h2z"/>
+      <path fill="#9388c0" d="M2 2h18v14H2z"/>
+      <path class="paper" d="M2 2h18v11H2z"/>
+      <path class="shade" d="M5 2h12v5H5z"/>
+      <path fill="#c1bce4" d="M6 2h10v4H6z"/>
+    </g>
+    <!-- Lights -->
+    <g transform="translate(204 21)">
+      <g class="ball loop">
+        <path class="shade" d="M-1-27h2v16h-2z"/>
+        <circle r="15" class="ink"/>
+        <g clip-path="url(#bulb)">
+          <g class="spin">
+            <path class="ice" d="M-22 -14h3v3h-3zM2 -14h3v3h-3zM-34 -10h3v3h-3zM-10 -10h3v3h-3zM-18 -6h3v3h-3zM6 -6h3v3h-3zM-22 -2h3v3h-3zM2 -2h3v3h-3zM-22 2h3v3h-3zM2 2h3v3h-3zM-18 6h3v3h-3zM6 6h3v3h-3zM-34 10h3v3h-3zM-10 10h3v3h-3z"/>
+        <path class="shade" d="M-18 -14h3v3h-3zM6 -14h3v3h-3zM-30 -10h3v3h-3zM-6 -10h3v3h-3zM-38 -6h3v3h-3zM-14 -6h3v3h-3zM10 -6h3v3h-3zM-18 -2h3v3h-3zM6 -2h3v3h-3zM-18 2h3v3h-3zM6 2h3v3h-3zM-38 6h3v3h-3zM-14 6h3v3h-3zM10 6h3v3h-3zM-30 10h3v3h-3zM-6 10h3v3h-3z"/>
+        <path class="rose" d="M-38 -14h3v3h-3zM-14 -14h3v3h-3zM10 -14h3v3h-3zM-26 -10h3v3h-3zM-2 -10h3v3h-3zM-34 -6h3v3h-3zM-10 -6h3v3h-3zM-38 -2h3v3h-3zM-14 -2h3v3h-3zM10 -2h3v3h-3zM-38 2h3v3h-3zM-14 2h3v3h-3zM10 2h3v3h-3zM-34 6h3v3h-3zM-10 6h3v3h-3zM-26 10h3v3h-3zM-2 10h3v3h-3z"/>
+        <path class="iris" d="M-34 -14h3v3h-3zM-10 -14h3v3h-3zM-22 -10h3v3h-3zM2 -10h3v3h-3zM-30 -6h3v3h-3zM-6 -6h3v3h-3zM-34 -2h3v3h-3zM-10 -2h3v3h-3zM-34 2h3v3h-3zM-10 2h3v3h-3zM-30 6h3v3h-3zM-6 6h3v3h-3zM-22 10h3v3h-3zM2 10h3v3h-3z"/>
+        <path class="mint" d="M-30 -14h3v3h-3zM-6 -14h3v3h-3zM-18 -10h3v3h-3zM6 -10h3v3h-3zM-26 -6h3v3h-3zM-2 -6h3v3h-3zM-30 -2h3v3h-3zM-6 -2h3v3h-3zM-30 2h3v3h-3zM-6 2h3v3h-3zM-26 6h3v3h-3zM-2 6h3v3h-3zM-18 10h3v3h-3zM6 10h3v3h-3z"/>
+        <path class="paper" d="M-26 -14h3v3h-3zM-2 -14h3v3h-3zM-38 -10h3v3h-3zM-14 -10h3v3h-3zM10 -10h3v3h-3zM-22 -6h3v3h-3zM2 -6h3v3h-3zM-26 -2h3v3h-3zM-2 -2h3v3h-3zM-26 2h3v3h-3zM-2 2h3v3h-3zM-22 6h3v3h-3zM2 6h3v3h-3zM-38 10h3v3h-3zM-14 10h3v3h-3zM10 10h3v3h-3z"/>
+          </g>
+          <path fill="#15141b" opacity=".42" d="M-15-13h5v18h3v3h12V6h3v-19h7v28h-30z"/>
+        </g>
+        <use href="#glint" x="-7" y="-7" class="paper blink"/>
+      </g>
+    </g>
+    <g class="party loop">
+      <use href="#glint" class="blink mint" transform="translate(27 12) scale(0.55)" style="animation-delay:-0ms"/>
+        <use href="#glint" class="blink iris" transform="translate(26 33) scale(1)" style="animation-delay:-330ms"/>
+        <use href="#glint" class="blink rose" transform="translate(70 14) scale(0.62)" style="animation-delay:-660ms"/>
+        <use href="#glint" class="blink ice" transform="translate(69 68) scale(0.8)" style="animation-delay:-990ms"/>
+        <use href="#glint" class="blink mint" transform="translate(53 76) scale(0.4)" style="animation-delay:-1320ms"/>
+        <use href="#glint" class="blink iris" transform="translate(227 37) scale(0.9)" style="animation-delay:-1650ms"/>
+        <use href="#glint" class="blink rose" transform="translate(245 56) scale(0.4)" style="animation-delay:-1980ms"/>
+        <use href="#glint" class="blink ice" transform="translate(193 56) scale(0.56)" style="animation-delay:-2310ms"/>
+        <use href="#glint" class="blink mint" transform="translate(189 74) scale(0.86)" style="animation-delay:-2640ms"/>
+        <use href="#glint" class="blink iris" transform="translate(14 40) scale(0.6)" style="animation-delay:-2970ms"/>
+        <use href="#glint" class="blink rose" transform="translate(238 16) scale(0.47)" style="animation-delay:-3300ms"/>
+    </g>
+  </g>
+  <g class="loop one mint" transform="translate(53 18)">
+    <g class="loop labelone">
+      <rect x="-22" y="14" width="38" height="12" rx="3" stroke="#15141b" stroke-width=".8"/>
+      <text class="ink" x="-3" y="22.3" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7" font-weight="bold">agent 1</text>
+    </g>
+    <use href="#pointer"/>
+  </g>
+  <g class="loop two rose" transform="translate(31 52)">
+    <g class="loop labeltwo">
+      <rect x="-22" y="14" width="38" height="12" rx="3" stroke="#15141b" stroke-width=".8"/>
+      <text class="ink" x="-3" y="22.3" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7" font-weight="bold">agent 2</text>
+    </g>
+    <use href="#pointer"/>
+  </g>
+  <g class="loop three ice" transform="translate(211 52)">
+    <g class="loop labelthree">
+      <rect x="7" y="14" width="38" height="12" rx="3" stroke="#15141b" stroke-width=".8"/>
+      <text class="ink" x="26" y="22.3" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7" font-weight="bold">agent 3</text>
+    </g>
+    <use href="#pointer"/>
+  </g>
+</svg>

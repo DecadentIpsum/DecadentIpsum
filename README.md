@@ -17,11 +17,19 @@ I lead teams of AI agents that build software. I design the workflow, decide wha
 - **During review**, I read the code and try to break the result. A missed case becomes a new test.
 - **Across runs**, I compare quality and cost. I give an agent more freedom when its results justify it.
 
-### Your turn at the keyboard
+<h3 align="center">Your turn at the keyboard</h3>
 
-I asked three AI agents to spell my name. The disco ball was their idea.
+<p align="center">I asked three AI agents to spell my name. The disco ball was their idea.</p>
 
-[Wake my Macintosh](https://www.decadentipsum.me/) and type [`agents`](https://www.decadentipsum.me/agents).
+<p align="center">
+  <a href="https://www.decadentipsum.me/agents">
+    <img src="https://raw.githubusercontent.com/DecadentIpsum/DecadentIpsum/master/assets/macintosh.svg" width="528" alt="Watch the agents type on my pixel Macintosh and start a disco">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.decadentipsum.me/">Wake my Macintosh</a> and type <a href="https://www.decadentipsum.me/agents"><code>agents</code></a>.
+</p>
 
 ---
 
